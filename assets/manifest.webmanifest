@@ -1,0 +1,13 @@
+{
+  "name": "Countdown nach Hanoi",
+  "short_name": "Vietnam",
+  "start_url": "../",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#fff6ef",
+  "theme_color": "#d1342a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
