@@ -60,6 +60,7 @@ QR_Karte_Taty.png    Druckvorlage für Türchen 1 (2000×2600), QR-Code auf die 
 - Zeiten immer als `Date.UTC(...)` mit Kommentar zur Lokalzeit.
 - Vor dem Push lokal prüfen, also `index.html` im Browser öffnen oder einen Playwright-Screenshot bei 390px und 1280px machen. Achte auf Überlappungen und horizontales Scrollen.
 - Autor der Commits ist Alejandro (`The Real Gober <118486792+Gober-x64@users.noreply.github.com>`, lokal per `git config user.name/user.email` setzen). Claude steht als `Co-Authored-By` im Trailer.
+- **Nie direkt auf `main` mergen oder pushen.** Änderungen auf dem Feature-Branch committen und pushen, Screenshots (390px und 1280px) zeigen und erst nach ausdrücklicher Bestätigung von Alejandro nach `main` mergen und pushen.
 - Commits klein und mit deutscher Nachricht. Nach dem Push 1–2 Minuten warten und dann die Live-URL prüfen.
 
 ## QR-Karte
